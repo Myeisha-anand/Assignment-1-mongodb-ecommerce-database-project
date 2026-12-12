@@ -1,0 +1,200 @@
+[{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87c2"
+  },
+  "product_id": "P001",
+  "product_name": "Laptop",
+  "category": "Electronics",
+  "price": 1250,
+  "stock": 13
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87c3"
+  },
+  "product_id": "P002",
+  "product_name": "Smartphone",
+  "category": "Accessories",
+  "price": 2000,
+  "stock": 16
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87c4"
+  },
+  "product_id": "P003",
+  "product_name": "Headphones",
+  "category": "Computers",
+  "price": 2750,
+  "stock": 19
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87c5"
+  },
+  "product_id": "P004",
+  "product_name": "Keyboard",
+  "category": "Electronics",
+  "price": 3500,
+  "stock": 22
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87c6"
+  },
+  "product_id": "P005",
+  "product_name": "Mouse",
+  "category": "Accessories",
+  "price": 4250,
+  "stock": 25
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87c7"
+  },
+  "product_id": "P006",
+  "product_name": "Monitor",
+  "category": "Electronics",
+  "price": 5000,
+  "stock": 28
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87c8"
+  },
+  "product_id": "P007",
+  "product_name": "Tablet",
+  "category": "Accessories",
+  "price": 5750,
+  "stock": 31
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87c9"
+  },
+  "product_id": "P008",
+  "product_name": "Smartwatch",
+  "category": "Computers",
+  "price": 6500,
+  "stock": 34
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87ca"
+  },
+  "product_id": "P009",
+  "product_name": "Camera",
+  "category": "Electronics",
+  "price": 7250,
+  "stock": 37
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87cb"
+  },
+  "product_id": "P010",
+  "product_name": "Speaker",
+  "category": "Accessories",
+  "price": 8000,
+  "stock": 40
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87cc"
+  },
+  "product_id": "P011",
+  "product_name": "Printer",
+  "category": "Electronics",
+  "price": 8750,
+  "stock": 43
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87cd"
+  },
+  "product_id": "P012",
+  "product_name": "Power Bank",
+  "category": "Accessories",
+  "price": 9500,
+  "stock": 46
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87ce"
+  },
+  "product_id": "P013",
+  "product_name": "USB Drive",
+  "category": "Computers",
+  "price": 10250,
+  "stock": 49
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87cf"
+  },
+  "product_id": "P014",
+  "product_name": "Router",
+  "category": "Electronics",
+  "price": 11000,
+  "stock": 52
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87d0"
+  },
+  "product_id": "P015",
+  "product_name": "Webcam",
+  "category": "Accessories",
+  "price": 11750,
+  "stock": 55
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87d1"
+  },
+  "product_id": "P016",
+  "product_name": "Microphone",
+  "category": "Electronics",
+  "price": 12500,
+  "stock": 58
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87d2"
+  },
+  "product_id": "P017",
+  "product_name": "Hard Drive",
+  "category": "Accessories",
+  "price": 13250,
+  "stock": 61
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87d3"
+  },
+  "product_id": "P018",
+  "product_name": "Gaming Console",
+  "category": "Computers",
+  "price": 14000,
+  "stock": 64
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87d4"
+  },
+  "product_id": "P019",
+  "product_name": "Charger",
+  "category": "Electronics",
+  "price": 14750,
+  "stock": 67
+},
+{
+  "_id": {
+    "$oid": "6b1d9ac0ec1bdcd3750c87d5"
+  },
+  "product_id": "P020",
+  "product_name": "Earbuds",
+  "category": "Electronics",
+  "price": 15500,
+  "stock": 70
+}]
