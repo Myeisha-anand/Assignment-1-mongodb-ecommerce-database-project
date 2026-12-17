@@ -1,0 +1,2 @@
+# Queries
+Run each JavaScript file in mongosh connected to your own Atlas cluster with `load("path/to/file.js")`. Scripts select ecommerce_db and assume data already exists. Original documented commands are adapted to print results. Exact insertion and cleaning update commands were not supplied; no write operations are invented. Scripts have not been executed against Atlas here. Aggregation totals include cancelled orders.

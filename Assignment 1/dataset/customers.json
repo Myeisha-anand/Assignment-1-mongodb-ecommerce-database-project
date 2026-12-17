@@ -1,0 +1,600 @@
+[{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8790"
+  },
+  "customer_id": "C001",
+  "name": "Customer 1",
+  "email": "customer1@example.com",
+  "city": "Delhi",
+  "registration_date": {
+    "$date": "2024-01-01T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8791"
+  },
+  "customer_id": "C002",
+  "name": "Customer 2",
+  "email": "customer2@example.com",
+  "city": "Mumbai",
+  "registration_date": {
+    "$date": "2024-02-02T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8792"
+  },
+  "customer_id": "C003",
+  "name": "Customer 3",
+  "email": "customer3@example.com",
+  "city": "Bangalore",
+  "registration_date": {
+    "$date": "2024-03-03T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8793"
+  },
+  "customer_id": "C004",
+  "name": "Customer 4",
+  "email": "customer4@example.com",
+  "city": "Hyderabad",
+  "registration_date": {
+    "$date": "2024-04-04T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8794"
+  },
+  "customer_id": "C005",
+  "name": "Customer 5",
+  "email": "customer5@example.com",
+  "city": "Chennai",
+  "registration_date": {
+    "$date": "2024-05-05T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8795"
+  },
+  "customer_id": "C006",
+  "name": "Customer 6",
+  "email": "customer6@example.com",
+  "city": "Pune",
+  "registration_date": {
+    "$date": "2024-06-06T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8796"
+  },
+  "customer_id": "C007",
+  "name": "Customer 7",
+  "email": "customer7@example.com",
+  "city": "Kolkata",
+  "registration_date": {
+    "$date": "2024-07-07T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8797"
+  },
+  "customer_id": "C008",
+  "name": "Customer 8",
+  "email": "customer8@example.com",
+  "city": "Jaipur",
+  "registration_date": {
+    "$date": "2024-08-08T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8798"
+  },
+  "customer_id": "C009",
+  "name": "Customer 9",
+  "email": "customer9@example.com",
+  "city": "Lucknow",
+  "registration_date": {
+    "$date": "2024-09-09T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c8799"
+  },
+  "customer_id": "C010",
+  "name": "Customer 10",
+  "email": "customer10@example.com",
+  "city": "Ahmedabad",
+  "registration_date": {
+    "$date": "2024-10-10T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c879a"
+  },
+  "customer_id": "C011",
+  "name": "Customer 11",
+  "email": "customer11@example.com",
+  "city": "Delhi",
+  "registration_date": {
+    "$date": "2024-11-11T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c879b"
+  },
+  "customer_id": "C012",
+  "name": "Customer 12",
+  "email": "customer12@example.com",
+  "city": "Mumbai",
+  "registration_date": {
+    "$date": "2024-12-12T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c879c"
+  },
+  "customer_id": "C013",
+  "name": "Customer 13",
+  "email": "customer13@example.com",
+  "city": "Bangalore",
+  "registration_date": {
+    "$date": "2024-01-13T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c879d"
+  },
+  "customer_id": "C014",
+  "name": "Customer 14",
+  "email": "customer14@example.com",
+  "city": "Hyderabad",
+  "registration_date": {
+    "$date": "2024-02-14T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c879e"
+  },
+  "customer_id": "C015",
+  "name": "Customer 15",
+  "email": "customer15@example.com",
+  "city": "Chennai",
+  "registration_date": {
+    "$date": "2024-03-15T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c879f"
+  },
+  "customer_id": "C016",
+  "name": "Customer 16",
+  "email": "customer16@example.com",
+  "city": "Pune",
+  "registration_date": {
+    "$date": "2024-04-16T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a0"
+  },
+  "customer_id": "C017",
+  "name": "Customer 17",
+  "email": "customer17@example.com",
+  "city": "Kolkata",
+  "registration_date": {
+    "$date": "2024-05-17T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a1"
+  },
+  "customer_id": "C018",
+  "name": "Customer 18",
+  "email": "customer18@example.com",
+  "city": "Jaipur",
+  "registration_date": {
+    "$date": "2024-06-18T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a2"
+  },
+  "customer_id": "C019",
+  "name": "Customer 19",
+  "email": "customer19@example.com",
+  "city": "Lucknow",
+  "registration_date": {
+    "$date": "2024-07-19T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a3"
+  },
+  "customer_id": "C020",
+  "name": "Customer 20",
+  "email": "customer20@example.com",
+  "city": "Ahmedabad",
+  "registration_date": {
+    "$date": "2024-08-20T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a4"
+  },
+  "customer_id": "C021",
+  "name": "Customer 21",
+  "email": "customer21@example.com",
+  "city": "Delhi",
+  "registration_date": {
+    "$date": "2024-09-21T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a5"
+  },
+  "customer_id": "C022",
+  "name": "Customer 22",
+  "email": "customer22@example.com",
+  "city": "Mumbai",
+  "registration_date": {
+    "$date": "2024-10-22T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a6"
+  },
+  "customer_id": "C023",
+  "name": "Customer 23",
+  "email": "customer23@example.com",
+  "city": "Bangalore",
+  "registration_date": {
+    "$date": "2024-11-23T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a7"
+  },
+  "customer_id": "C024",
+  "name": "Customer 24",
+  "email": "customer24@example.com",
+  "city": "Hyderabad",
+  "registration_date": {
+    "$date": "2024-12-24T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a8"
+  },
+  "customer_id": "C025",
+  "name": "Customer 25",
+  "email": "customer25@example.com",
+  "city": "Chennai",
+  "registration_date": {
+    "$date": "2024-01-25T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87a9"
+  },
+  "customer_id": "C026",
+  "name": "Customer 26",
+  "email": "customer26@example.com",
+  "city": "Pune",
+  "registration_date": {
+    "$date": "2024-02-26T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87aa"
+  },
+  "customer_id": "C027",
+  "name": "Customer 27",
+  "email": "customer27@example.com",
+  "city": "Kolkata",
+  "registration_date": {
+    "$date": "2024-03-27T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87ab"
+  },
+  "customer_id": "C028",
+  "name": "Customer 28",
+  "email": "customer28@example.com",
+  "city": "Jaipur",
+  "registration_date": {
+    "$date": "2024-03-31T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87ac"
+  },
+  "customer_id": "C029",
+  "name": "Customer 29",
+  "email": "customer29@example.com",
+  "city": "Lucknow",
+  "registration_date": {
+    "$date": "2024-05-01T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87ad"
+  },
+  "customer_id": "C030",
+  "name": "Customer 30",
+  "email": "customer30@example.com",
+  "city": "Ahmedabad",
+  "registration_date": {
+    "$date": "2024-06-02T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87ae"
+  },
+  "customer_id": "C031",
+  "name": "Customer 31",
+  "email": "customer31@example.com",
+  "city": "Delhi",
+  "registration_date": {
+    "$date": "2024-07-03T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87af"
+  },
+  "customer_id": "C032",
+  "name": "Customer 32",
+  "email": "customer32@example.com",
+  "city": "Mumbai",
+  "registration_date": {
+    "$date": "2024-08-04T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b0"
+  },
+  "customer_id": "C033",
+  "name": "Customer 33",
+  "email": "customer33@example.com",
+  "city": "Bangalore",
+  "registration_date": {
+    "$date": "2024-09-05T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b1"
+  },
+  "customer_id": "C034",
+  "name": "Customer 34",
+  "email": "customer34@example.com",
+  "city": "Hyderabad",
+  "registration_date": {
+    "$date": "2024-10-06T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b2"
+  },
+  "customer_id": "C035",
+  "name": "Customer 35",
+  "email": "customer35@example.com",
+  "city": "Chennai",
+  "registration_date": {
+    "$date": "2024-11-07T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b3"
+  },
+  "customer_id": "C036",
+  "name": "Customer 36",
+  "email": "customer36@example.com",
+  "city": "Pune",
+  "registration_date": {
+    "$date": "2024-12-08T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b4"
+  },
+  "customer_id": "C037",
+  "name": "Customer 37",
+  "email": "customer37@example.com",
+  "city": "Kolkata",
+  "registration_date": {
+    "$date": "2024-01-09T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b5"
+  },
+  "customer_id": "C038",
+  "name": "Customer 38",
+  "email": "customer38@example.com",
+  "city": "Jaipur",
+  "registration_date": {
+    "$date": "2024-02-10T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b6"
+  },
+  "customer_id": "C039",
+  "name": "Customer 39",
+  "email": "customer39@example.com",
+  "city": "Lucknow",
+  "registration_date": {
+    "$date": "2024-03-11T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b7"
+  },
+  "customer_id": "C040",
+  "name": "Customer 40",
+  "email": "customer40@example.com",
+  "city": "Ahmedabad",
+  "registration_date": {
+    "$date": "2024-04-12T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b8"
+  },
+  "customer_id": "C041",
+  "name": "Customer 41",
+  "email": "customer41@example.com",
+  "city": "Delhi",
+  "registration_date": {
+    "$date": "2024-05-13T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87b9"
+  },
+  "customer_id": "C042",
+  "name": "Customer 42",
+  "email": "customer42@example.com",
+  "city": "Mumbai",
+  "registration_date": {
+    "$date": "2024-06-14T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87ba"
+  },
+  "customer_id": "C043",
+  "name": "Customer 43",
+  "email": "customer43@example.com",
+  "city": "Bangalore",
+  "registration_date": {
+    "$date": "2024-07-15T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87bb"
+  },
+  "customer_id": "C044",
+  "name": "Customer 44",
+  "email": "customer44@example.com",
+  "city": "Hyderabad",
+  "registration_date": {
+    "$date": "2024-08-16T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87bc"
+  },
+  "customer_id": "C045",
+  "name": "Customer 45",
+  "email": "customer45@example.com",
+  "city": "Chennai",
+  "registration_date": {
+    "$date": "2024-09-17T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87bd"
+  },
+  "customer_id": "C046",
+  "name": "Customer 46",
+  "email": "customer46@example.com",
+  "city": "Pune",
+  "registration_date": {
+    "$date": "2024-10-18T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87be"
+  },
+  "customer_id": "C047",
+  "name": "Customer 47",
+  "email": "customer47@example.com",
+  "city": "Kolkata",
+  "registration_date": {
+    "$date": "2024-11-19T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87bf"
+  },
+  "customer_id": "C048",
+  "name": "Customer 48",
+  "email": "customer48@example.com",
+  "city": "Jaipur",
+  "registration_date": {
+    "$date": "2024-12-20T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87c0"
+  },
+  "customer_id": "C049",
+  "name": "Customer 49",
+  "email": "customer49@example.com",
+  "city": "New Delhi",
+  "registration_date": {
+    "$date": "2024-01-21T18:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d9a9cec1bdcd3750c87c1"
+  },
+  "customer_id": "C050",
+  "name": "Customer 50",
+  "email": "customer50@example.com",
+  "city": "Ahmedabad",
+  "registration_date": {
+    "$date": "2024-02-22T18:30:00.000Z"
+  }
+}]
