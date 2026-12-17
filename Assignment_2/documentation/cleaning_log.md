@@ -1,0 +1,2 @@
+# Data quality and cleaning
+Reported raw rows: 110,527; missing cells: 0; exact duplicate rows: 0; duplicate appointment IDs: 0. One negative age and five negative calendar lead times were excluded (disjoint). Retained: 110,521. No imputation. Preserve same-day appointments and disability codes. Convert dates and identifiers; derive no_show and waiting_days. Full cleaning screenshots were not supplied. See report for details.

@@ -1,0 +1,9 @@
+metric,value
+raw_appointments,110527
+clean_appointments,110521
+attended,88207
+missed,22314
+no_show_percent,20.19
+mean_lead_days,10.18
+neighbourhoods,81
+above_30_days,10378
