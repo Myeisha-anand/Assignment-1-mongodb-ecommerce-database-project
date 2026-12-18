@@ -1,231 +1,116 @@
-# MongoDB Basics & Data Preparation – E-commerce Order Management System
+**Database Management Systems | MongoDB Projects**
 
-![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248) ![Platform](https://img.shields.io/badge/Platform-MongoDB%20Atlas-00684A) ![Project](https://img.shields.io/badge/Project-Academic-blue)
+**Repository:** DBMS-075091  
 
-## Project Overview
+**Repository identifier**: 075091  
 
-This postgraduate academic project demonstrates the use of MongoDB to build and manage a synthetic E-commerce Order Management System. It covers database creation, document insertion, querying, relationships, aggregation, data cleaning and validation.
+**Programme:** PGDM – Big Data Analytics
 
-## Database Details
+**Overview**
+This academic repository brings together three database management projects that apply MongoDB to business problems in e-commerce and healthcare. The work covers document-oriented data modelling, data preparation, validation, aggregation and business intelligence.
 
-| Parameter | Details |
-| --- | --- |
-| Database | `ecommerce_db` |
-| Platform | MongoDB Atlas |
-| Interface | MongoDB Compass and MONGOSH |
-| Total documents | 220 |
+**Project portfolio**
 
-## Collections
+**Project	Business focus	Database**
 
-| Collection | Documents | Purpose |
-| --- | ---: | --- |
-| `customers` | 50 | Customer information |
-| `products` | 20 | Product catalogue |
-| `orders` | 150 | Order transactions |
-| **Total** | **220** | |
+**Assignment 1**	E-commerce order management	`ecommerce_db`
 
-### Collection Structure
+**Assignment 2**	Patient no-shows and scheduling efficiency	`healthcare_db`
 
-- **Customers:** `customer_id`, `name`, `email`, `city`, `registration_date`.
-- **Products:** `product_id`, `product_name`, `category`, `price`, `stock`.
-- **Orders:** `order_id`, `customer_id`, `product_id`, `quantity`, `order_date`, `order_status`, `total_amount`.
+**Group Project**	Olist customer satisfaction and retention	`Olist`
 
-## Relationships
+**Assignment 1 – E-commerce Order Management System**
 
-```mermaid
-erDiagram
-    customers ||--o{ orders : customer_id
-    products ||--o{ orders : product_id
-```
+A synthetic e-commerce database designed to demonstrate MongoDB fundamentals, relationships and data preparation.
 
-- Customers (1:M) Orders through `customer_id`.
-- Products (1:M) Orders through `product_id`.
-- Orders connect customers and products using references.
+Collection	Records
 
-A referenced data model reduces duplication and simplifies maintenance. MongoDB's `$lookup` aggregation stage retrieves related information when required.
+Customers	50
 
-## Technologies Used
+Products	20
 
-- MongoDB Atlas
-- MongoDB Compass
-- MONGOSH
-- JSON
-- Microsoft Excel
-- Microsoft Word
+Orders	150
 
-## MongoDB Operations Demonstrated
+Total	220
 
-1. Database and collection creation.
-2. Document insertion.
-3. Filtering and projection.
-4. Sorting.
-5. Aggregation using `$group`, `$sum` and `$avg`.
-6. Relationships using `$lookup`.
-7. Data cleaning and validation.
-8. Unique ID and document count checks.
+The assignment covers document insertion, filtering, projection, sorting, aggregation, customer–order and product–order relationships using `$lookup`, and correction of data-quality issues. Validation focuses on identifiers, references and document counts.
 
-## Data Generation Rules
+**Assignment 2 – Healthcare Appointment Analytics**
 
-| Collection | Rules |
-| --- | --- |
-| Customers | IDs C001–C050; synthetic names and emails; registration dates in 2024. |
-| Products | IDs P001–P020; price = ₹500 + (product number × ₹750); stock = 10 + (product number × 3). |
-| Orders | Cleaned IDs ORD-0001–ORD-0150; existing customer and product references; quantities generally 1–5; dates in 2025; total amount = product price × quantity. |
+This project uses the Medical Appointment No Shows dataset to examine missed appointments and booking lead times, supporting healthcare operations and resource planning.
 
-## Data Cleaning
+Original dataset: 110,527 appointments; cleaned dataset: 110,521 appointments.
+22,314 missed appointments; overall no-show rate: 20.19%.
 
-The project intentionally included data-quality issues such as missing values, inconsistent category names, inconsistent city formatting, duplicate identifiers, invalid references and incorrect quantities. The following corrections were documented:
+Average booking lead time: 10.18 calendar days.
 
-| Collection | Issue | Correction |
-| --- | --- | --- |
-| customers | Missing email | Restored `customer50@example.com` |
-| customers | City written as `new delhi` | Standardised to `New Delhi` |
-| products | Trailing whitespace in category | Standardised to `Electronics` |
-| orders | Duplicate order ID | Corrected second ID to `ORD-0149` |
-| orders | Invalid customer reference `C999` | Corrected to `C049` |
-| orders | Quantity was 0 | Corrected to 1 and total to ₹6,500 |
-| orders | Missing order date | Restored to 11 June 2025 |
+81 neighbourhoods represented in the cleaned dataset.
 
-These corrections improve consistency, completeness and relationship integrity. Exact cleaning commands are not reproduced because they were not supplied.
+The analysis identifies areas for targeted patient outreach and scheduling improvements. Six invalid records were excluded during preparation. Findings are descriptive rather than causal.
 
-## Example MongoDB Queries
+**Group Project – Olist Customer Satisfaction and Retention**
 
-### Access the Database
+My individual contribution focuses on customer review scores, delivery performance and repeat purchasing in the Brazilian e-commerce dataset.
 
-```javascript
-show dbs
-use ecommerce_db
-db.getName()
-show collections
-```
+**Metric	Result**
 
-### Filtering, Projection and Sorting
+Orders	99,441
 
-```javascript
-db.customers.find({ city: "Delhi" })
-db.products.find({ price: { $gt: 5000 } })
-db.orders.find({ order_status: "Delivered" })
-db.customers.find({}, { _id: 0, customer_id: 1, name: 1, city: 1 })
-db.customers.find().sort({ name: 1 })
-```
+Reviews	99,224
 
-### Customer–Order Relationship
+Repeat customers in delivered-order segmentation	3.00%
 
-```javascript
-db.orders.aggregate([
-  {
-    $lookup: {
-      from: "customers",
-      localField: "customer_id",
-      foreignField: "customer_id",
-      as: "customer_details"
-    }
-  },
-  { $unwind: "$customer_details" },
-  {
-    $project: {
-      _id: 0,
-      order_id: 1,
-      customer_id: 1,
-      customer_name: "$customer_details.name",
-      city: "$customer_details.city",
-      total_amount: 1,
-      order_status: 1
-    }
-  },
-  { $limit: 5 }
-])
-```
+Negative review rate – late delivery	62.40%
 
-### Aggregation by Order Status
+Negative review rate – on-time delivery	12.39%
 
-```javascript
-db.orders.aggregate([
-  {
-    $group: {
-      _id: "$order_status",
-      total_orders: { $sum: 1 },
-      total_revenue: { $sum: "$total_amount" }
-    }
-  },
-  { $sort: { total_orders: -1 } }
-])
-```
+Average rating – early delivery	4.29/5
 
-The monetary totals include orders of every status, including cancelled orders, and should not be interpreted as realised revenue.
+Average rating – late delivery	2.27/5
 
-## Data Validation
+![Olist customer satisfaction dashboard](Group_Project/dashboard/Dashboard.png)
+The dashboard highlights the association between delivery performance and customer satisfaction, alongside opportunities to improve repeat purchasing. Delivery summary denominators differ and require reconciliation; three reconstructed aggregation pipelines remain untested. See the validation documentation for details.
+**Tools and techniques**
 
-### Document Counts and Unique IDs
+MongoDB Atlas – cloud database management
 
-```javascript
-db.customers.countDocuments()
-db.products.countDocuments()
-db.orders.countDocuments()
+MongoDB Compass and mongosh – querying, inspection and validation
 
-db.customers.distinct("customer_id").length
-db.products.distinct("product_id").length
-db.orders.distinct("order_id").length
-```
+MongoDB Charts – dashboard development
 
-The expected counts are 50, 20 and 150 respectively. Distinct ID counts should match document counts, alongside checks that identifiers are present and valid.
+CSV and JSON – structured data exchange
 
-### Relationship Integrity
+Aggregation pipelines – `$match`, `$lookup`, `$unwind`, `$group`, `$project`, `$sort` and `$out`
 
-```javascript
-db.orders.aggregate([
-  {
-    $lookup: {
-      from: "customers",
-      localField: "customer_id",
-      foreignField: "customer_id",
-      as: "customer_check"
-    }
-  },
-  {
-    $lookup: {
-      from: "products",
-      localField: "product_id",
-      foreignField: "product_id",
-      as: "product_check"
-    }
-  },
-  {
-    $match: {
-      $or: [
-        { customer_check: { $size: 0 } },
-        { product_check: { $size: 0 } }
-      ]
-    }
-  },
-  { $count: "invalid_relationships" }
-])
-```
+GitHub and Markdown – project organisation and documentation
 
-An empty result from this pipeline indicates that no orders matched the missing-reference condition. These are validation queries and expected interpretations, not recorded execution results.
+**Repository organisation**
 
-## Getting Started
+The two individual assignment folders contain their respective project materials. The `Group_Project/` directory contains `dashboard/`, `data/`, `documentation/`, `output/` and `queries/`, together with a project-specific README.
 
-1. Connect MongoDB Compass or MONGOSH to your MongoDB Atlas cluster using your own connection credentials.
-2. Select the `ecommerce_db` database.
-3. Ensure the three collections contain the project dataset before running the example queries.
-4. Run the filtering, aggregation and validation commands in MONGOSH.
+**Learning outcomes**
 
-Do not commit database passwords or connection strings containing credentials to GitHub.
+Design document-oriented databases and identify relationships between collections.
 
-## Learning Outcomes
+Prepare and validate datasets before analysis.
 
-- Understanding document-oriented database design.
-- Retrieving and transforming data using MongoDB queries.
-- Connecting collections through references and aggregation.
-- Summarising order data for business analysis.
-- Identifying and correcting data-quality issues.
-- Validating document counts, identifiers and relationships.
+Develop MongoDB queries and aggregation pipelines for business questions.
 
-## Scope and Limitations
+Translate analytical outputs into managerial insights and recommendations.
 
-This is a simplified synthetic dataset intended for academic learning. It does not include separate payment, shipment, returns or discount collections and does not represent actual commercial transactions.
+Document workflows, limitations and execution evidence for reproducibility.
 
-## Conclusion
 
-The project demonstrates how MongoDB can be used to organise e-commerce data, retrieve meaningful information, connect related records and maintain data quality. It provides a practical foundation for NoSQL database management and business analytics.
+**Dataset sources**
+
+**Assignment 1:** synthetic e-commerce dataset created for academic use.
+
+**Assignment 2:** Medical Appointment No Shows.
+
+**Group Project**: Brazilian E-Commerce Public Dataset by Olist.
+
+External datasets remain subject to their respective source terms. Refer to the individual project documentation for data availability and reproduction instructions. Database credentials are not required to browse this repository and should never be committed.
+
+**Academic note**
+
+Prepared for academic learning in database management and business analytics. AI assistance was used in query drafting, documentation and interpretation; execution evidence and limitations are documented in the respective projects.
